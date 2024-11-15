@@ -1,0 +1,42 @@
+C:\Users\miloe\documents\visual studio 2010\Projects\Pizza Ordering system\Pizza Ordering system\bin\Debug\Pizza Ordering system.exe
+C:\Users\miloe\documents\visual studio 2010\Projects\Pizza Ordering system\Pizza Ordering system\bin\Debug\Pizza Ordering system.pdb
+C:\Users\miloe\documents\visual studio 2010\Projects\Pizza Ordering system\Pizza Ordering system\bin\Debug\Pizza Ordering system.xml
+C:\Users\miloe\documents\visual studio 2010\Projects\Pizza Ordering system\Pizza Ordering system\obj\x86\Debug\Pizza_Ordering_system.frm.resources
+C:\Users\miloe\documents\visual studio 2010\Projects\Pizza Ordering system\Pizza Ordering system\obj\x86\Debug\Pizza_Ordering_system.Resources.resources
+C:\Users\miloe\documents\visual studio 2010\Projects\Pizza Ordering system\Pizza Ordering system\obj\x86\Debug\Pizza Ordering system.vbproj.GenerateResource.Cache
+C:\Users\miloe\documents\visual studio 2010\Projects\Pizza Ordering system\Pizza Ordering system\obj\x86\Debug\Pizza Ordering system.exe
+C:\Users\miloe\documents\visual studio 2010\Projects\Pizza Ordering system\Pizza Ordering system\obj\x86\Debug\Pizza Ordering system.xml
+C:\Users\miloe\documents\visual studio 2010\Projects\Pizza Ordering system\Pizza Ordering system\obj\x86\Debug\Pizza Ordering system.pdb
+C:\Users\cielo\OneDrive\Desktop\Pizza Ordering system\obj\x86\Debug\Pizza Ordering system.exe
+C:\Users\cielo\OneDrive\Desktop\Pizza Ordering system\obj\x86\Debug\Pizza Ordering system.xml
+C:\Users\cielo\OneDrive\Desktop\Pizza Ordering system\obj\x86\Debug\Pizza Ordering system.pdb
+C:\Users\cielo\OneDrive\Desktop\Pizza Ordering system\bin\Debug\Pizza Ordering system.exe
+C:\Users\cielo\OneDrive\Desktop\Pizza Ordering system\bin\Debug\Pizza Ordering system.pdb
+C:\Users\cielo\OneDrive\Desktop\Pizza Ordering system\bin\Debug\Pizza Ordering system.xml
+C:\Users\cielo\OneDrive\Desktop\Pizza Ordering system\obj\x86\Debug\Pizza_Ordering_system.frm.resources
+C:\Users\cielo\OneDrive\Desktop\Pizza Ordering system\obj\x86\Debug\Pizza_Ordering_system.Resources.resources
+C:\Users\cielo\OneDrive\Desktop\Pizza Ordering system\obj\x86\Debug\Pizza Ordering system.vbproj.GenerateResource.Cache
+C:\Users\shiro\source\repos\2ndplan\bin\Debug\Pizza Ordering system.exe.config
+C:\Users\shiro\source\repos\2ndplan\bin\Debug\Pizza Ordering system.exe
+C:\Users\shiro\source\repos\2ndplan\bin\Debug\Pizza Ordering system.pdb
+C:\Users\shiro\source\repos\2ndplan\bin\Debug\Pizza Ordering system.xml
+C:\Users\shiro\source\repos\2ndplan\obj\x86\Debug\Pizza Ordering system.vbproj.AssemblyReference.cache
+C:\Users\shiro\source\repos\2ndplan\obj\x86\Debug\Pizza_Ordering_system.frm.resources
+C:\Users\shiro\source\repos\2ndplan\obj\x86\Debug\Pizza_Ordering_system.Resources.resources
+C:\Users\shiro\source\repos\2ndplan\obj\x86\Debug\Pizza Ordering system.vbproj.GenerateResource.cache
+C:\Users\shiro\source\repos\2ndplan\obj\x86\Debug\Pizza Ordering system.vbproj.CoreCompileInputs.cache
+C:\Users\shiro\source\repos\2ndplan\obj\x86\Debug\Pizza Ordering system.exe
+C:\Users\shiro\source\repos\2ndplan\obj\x86\Debug\Pizza Ordering system.xml
+C:\Users\shiro\source\repos\2ndplan\obj\x86\Debug\Pizza Ordering system.pdb
+C:\Users\QC University\source\repos\2ndplanOOP\bin\Debug\Pizza Ordering system.exe.config
+C:\Users\QC University\source\repos\2ndplanOOP\bin\Debug\Pizza Ordering system.exe
+C:\Users\QC University\source\repos\2ndplanOOP\bin\Debug\Pizza Ordering system.pdb
+C:\Users\QC University\source\repos\2ndplanOOP\bin\Debug\Pizza Ordering system.xml
+C:\Users\QC University\source\repos\2ndplanOOP\obj\x86\Debug\Pizza Ordering system.vbproj.AssemblyReference.cache
+C:\Users\QC University\source\repos\2ndplanOOP\obj\x86\Debug\Pizza_Ordering_system.frm.resources
+C:\Users\QC University\source\repos\2ndplanOOP\obj\x86\Debug\Pizza_Ordering_system.Resources.resources
+C:\Users\QC University\source\repos\2ndplanOOP\obj\x86\Debug\Pizza Ordering system.vbproj.GenerateResource.cache
+C:\Users\QC University\source\repos\2ndplanOOP\obj\x86\Debug\Pizza Ordering system.vbproj.CoreCompileInputs.cache
+C:\Users\QC University\source\repos\2ndplanOOP\obj\x86\Debug\Pizza Ordering system.exe
+C:\Users\QC University\source\repos\2ndplanOOP\obj\x86\Debug\Pizza Ordering system.xml
+C:\Users\QC University\source\repos\2ndplanOOP\obj\x86\Debug\Pizza Ordering system.pdb

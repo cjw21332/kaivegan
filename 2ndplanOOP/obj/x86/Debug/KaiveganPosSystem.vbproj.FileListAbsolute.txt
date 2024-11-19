@@ -1,0 +1,12 @@
+C:\Users\QCU\source\repos\kaivegan\2ndplanOOP\bin\Debug\Pizza Ordering system.exe.config
+C:\Users\QCU\source\repos\kaivegan\2ndplanOOP\bin\Debug\Pizza Ordering system.exe
+C:\Users\QCU\source\repos\kaivegan\2ndplanOOP\bin\Debug\Pizza Ordering system.pdb
+C:\Users\QCU\source\repos\kaivegan\2ndplanOOP\bin\Debug\Pizza Ordering system.xml
+C:\Users\QCU\source\repos\kaivegan\2ndplanOOP\obj\x86\Debug\KaiveganPosSystem.vbproj.AssemblyReference.cache
+C:\Users\QCU\source\repos\kaivegan\2ndplanOOP\obj\x86\Debug\Pizza_Ordering_system.frm.resources
+C:\Users\QCU\source\repos\kaivegan\2ndplanOOP\obj\x86\Debug\Pizza_Ordering_system.Resources.resources
+C:\Users\QCU\source\repos\kaivegan\2ndplanOOP\obj\x86\Debug\KaiveganPosSystem.vbproj.GenerateResource.cache
+C:\Users\QCU\source\repos\kaivegan\2ndplanOOP\obj\x86\Debug\KaiveganPosSystem.vbproj.CoreCompileInputs.cache
+C:\Users\QCU\source\repos\kaivegan\2ndplanOOP\obj\x86\Debug\Pizza Ordering system.exe
+C:\Users\QCU\source\repos\kaivegan\2ndplanOOP\obj\x86\Debug\Pizza Ordering system.xml
+C:\Users\QCU\source\repos\kaivegan\2ndplanOOP\obj\x86\Debug\Pizza Ordering system.pdb

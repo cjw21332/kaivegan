@@ -23,70 +23,70 @@ Partial Class frm
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Me.gb11inches = New System.Windows.Forms.GroupBox()
-        Me.txtThree = New System.Windows.Forms.TextBox()
-        Me.txtLuncheon = New System.Windows.Forms.TextBox()
-        Me.txtLoaded = New System.Windows.Forms.TextBox()
-        Me.txtMeatlovers = New System.Windows.Forms.TextBox()
-        Me.btnPlusTK = New System.Windows.Forms.Button()
-        Me.btnMinusTK = New System.Windows.Forms.Button()
-        Me.btnPlusLM = New System.Windows.Forms.Button()
-        Me.btnMinusLM = New System.Windows.Forms.Button()
-        Me.btnPlusLH = New System.Windows.Forms.Button()
-        Me.btnMinusLH = New System.Windows.Forms.Button()
-        Me.btnPlusMD = New System.Windows.Forms.Button()
-        Me.btnMinusMD = New System.Windows.Forms.Button()
-        Me.lblGulay4 = New System.Windows.Forms.Label()
-        Me.lblGulay3 = New System.Windows.Forms.Label()
-        Me.lblGulay2 = New System.Windows.Forms.Label()
-        Me.lblGulay1 = New System.Windows.Forms.Label()
+        Me.txtGreenGarden = New System.Windows.Forms.TextBox()
+        Me.txtMushroom = New System.Windows.Forms.TextBox()
+        Me.txtVeggieSupreme = New System.Windows.Forms.TextBox()
+        Me.txtMargherita = New System.Windows.Forms.TextBox()
+        Me.btnPlusGG = New System.Windows.Forms.Button()
+        Me.btnMinusGG = New System.Windows.Forms.Button()
+        Me.btnPlusMU = New System.Windows.Forms.Button()
+        Me.btnMinusMU = New System.Windows.Forms.Button()
+        Me.btnPlusVS = New System.Windows.Forms.Button()
+        Me.btnMinusVS = New System.Windows.Forms.Button()
+        Me.btnPlusMG = New System.Windows.Forms.Button()
+        Me.btnMinusMG = New System.Windows.Forms.Button()
+        Me.GreenGarden = New System.Windows.Forms.Label()
+        Me.Mushroom = New System.Windows.Forms.Label()
+        Me.VeggieSupreme = New System.Windows.Forms.Label()
+        Me.Margherita = New System.Windows.Forms.Label()
         Me.lblPizza = New System.Windows.Forms.Label()
         Me.gbGulayset2 = New System.Windows.Forms.GroupBox()
-        Me.txt2Three = New System.Windows.Forms.TextBox()
-        Me.txt2Luncheon = New System.Windows.Forms.TextBox()
-        Me.txt2Loaded = New System.Windows.Forms.TextBox()
-        Me.txt2Meatlovers = New System.Windows.Forms.TextBox()
-        Me.btn2PlusTK = New System.Windows.Forms.Button()
-        Me.btn2MinusTK = New System.Windows.Forms.Button()
-        Me.btn2PlusLM = New System.Windows.Forms.Button()
-        Me.btn2MinusLM = New System.Windows.Forms.Button()
-        Me.btn2PlusLH = New System.Windows.Forms.Button()
-        Me.btn2MinusLH = New System.Windows.Forms.Button()
-        Me.btn2PlusMD = New System.Windows.Forms.Button()
-        Me.btn2MinusMD = New System.Windows.Forms.Button()
-        Me.lblGulay8 = New System.Windows.Forms.Label()
-        Me.lbl2Gulay7 = New System.Windows.Forms.Label()
-        Me.lbl2Gulay6 = New System.Windows.Forms.Label()
-        Me.lbl2Meatlovers = New System.Windows.Forms.Label()
+        Me.txt2DriedFruit = New System.Windows.Forms.TextBox()
+        Me.txt2Tempeh = New System.Windows.Forms.TextBox()
+        Me.txt2Hummus = New System.Windows.Forms.TextBox()
+        Me.txt2Quinoa = New System.Windows.Forms.TextBox()
+        Me.btn2PlusDF = New System.Windows.Forms.Button()
+        Me.btn2MinusDF = New System.Windows.Forms.Button()
+        Me.btn2PlusTempeh = New System.Windows.Forms.Button()
+        Me.btn2MinusTempeh = New System.Windows.Forms.Button()
+        Me.btn2PlusHummus = New System.Windows.Forms.Button()
+        Me.btn2MinusHummus = New System.Windows.Forms.Button()
+        Me.btn2PlusQuinoa = New System.Windows.Forms.Button()
+        Me.btn2MinusQuinoa = New System.Windows.Forms.Button()
+        Me.lblDriedFruit = New System.Windows.Forms.Label()
+        Me.lbl2Tempeh = New System.Windows.Forms.Label()
+        Me.lbl2Hummus = New System.Windows.Forms.Label()
+        Me.lbl2Quinoa = New System.Windows.Forms.Label()
         Me.AddOn = New System.Windows.Forms.GroupBox()
-        Me.btnPlusVegies = New System.Windows.Forms.Button()
-        Me.btnPlusHotdog = New System.Windows.Forms.Button()
-        Me.btnPlusExtraspice2 = New System.Windows.Forms.Button()
-        Me.btnPlusExtraSpice1 = New System.Windows.Forms.Button()
-        Me.txtVegies = New System.Windows.Forms.TextBox()
-        Me.txtHotdog = New System.Windows.Forms.TextBox()
-        Me.txtMeat = New System.Windows.Forms.TextBox()
-        Me.txtExtraSpice1 = New System.Windows.Forms.TextBox()
-        Me.btnMinusVegies = New System.Windows.Forms.Button()
-        Me.btnMinusHotdog = New System.Windows.Forms.Button()
-        Me.btnMinusMeat = New System.Windows.Forms.Button()
-        Me.btnMinusExtraSpice = New System.Windows.Forms.Button()
-        Me.ExtraVegies = New System.Windows.Forms.Label()
-        Me.Extraspice3 = New System.Windows.Forms.Label()
-        Me.Extraspice2 = New System.Windows.Forms.Label()
-        Me.Extraspice1 = New System.Windows.Forms.Label()
+        Me.btnPlusMushrooms = New System.Windows.Forms.Button()
+        Me.btnBellpeppers = New System.Windows.Forms.Button()
+        Me.btnPlusOlives = New System.Windows.Forms.Button()
+        Me.btnPlusVeganCheese = New System.Windows.Forms.Button()
+        Me.txtMushrooms = New System.Windows.Forms.TextBox()
+        Me.txtBellPeppers = New System.Windows.Forms.TextBox()
+        Me.txtOlives = New System.Windows.Forms.TextBox()
+        Me.txtVeganCheese = New System.Windows.Forms.TextBox()
+        Me.btnMushrooms = New System.Windows.Forms.Button()
+        Me.btnBellpepper = New System.Windows.Forms.Button()
+        Me.btnOlives = New System.Windows.Forms.Button()
+        Me.btnMinusVeganCheese = New System.Windows.Forms.Button()
+        Me.Mushrooms = New System.Windows.Forms.Label()
+        Me.BellPeppers = New System.Windows.Forms.Label()
+        Me.Olives = New System.Windows.Forms.Label()
+        Me.VeganCheese = New System.Windows.Forms.Label()
         Me.gbDrinks = New System.Windows.Forms.GroupBox()
-        Me.btnPlusSprite = New System.Windows.Forms.Button()
-        Me.btnPlusRoyal = New System.Windows.Forms.Button()
-        Me.btnPlusCoke = New System.Windows.Forms.Button()
-        Me.txtSprite = New System.Windows.Forms.TextBox()
-        Me.txtRoyal = New System.Windows.Forms.TextBox()
-        Me.txtCoke = New System.Windows.Forms.TextBox()
-        Me.btnMinusSprite = New System.Windows.Forms.Button()
-        Me.btnMinusRoyal = New System.Windows.Forms.Button()
-        Me.btnMinusCoke = New System.Windows.Forms.Button()
+        Me.btnPlusMixedBerryJuice = New System.Windows.Forms.Button()
+        Me.btnPlusAppleJuice = New System.Windows.Forms.Button()
+        Me.btnPlusOrangeJuice = New System.Windows.Forms.Button()
+        Me.txtMixedBerryJuice = New System.Windows.Forms.TextBox()
+        Me.txtAppleJuice = New System.Windows.Forms.TextBox()
+        Me.txtOrangeJuice = New System.Windows.Forms.TextBox()
+        Me.btnMinusMixedBerryJuice = New System.Windows.Forms.Button()
+        Me.btnMinusAppleJuice = New System.Windows.Forms.Button()
+        Me.btnMinusOrangeJuice = New System.Windows.Forms.Button()
         Me.lblShake3 = New System.Windows.Forms.Label()
         Me.lblShake2 = New System.Windows.Forms.Label()
-        Me.lblShake1 = New System.Windows.Forms.Label()
+        Me.lblOrangeJuice = New System.Windows.Forms.Label()
         Me.lblTotal = New System.Windows.Forms.Label()
         Me.txtTotal = New System.Windows.Forms.TextBox()
         Me.btnTotalOrder = New System.Windows.Forms.Button()
@@ -105,173 +105,173 @@ Partial Class frm
         'gb11inches
         '
         Me.gb11inches.BackColor = System.Drawing.Color.Transparent
-        Me.gb11inches.Controls.Add(Me.txtThree)
-        Me.gb11inches.Controls.Add(Me.txtLuncheon)
-        Me.gb11inches.Controls.Add(Me.txtLoaded)
-        Me.gb11inches.Controls.Add(Me.txtMeatlovers)
-        Me.gb11inches.Controls.Add(Me.btnPlusTK)
-        Me.gb11inches.Controls.Add(Me.btnMinusTK)
-        Me.gb11inches.Controls.Add(Me.btnPlusLM)
-        Me.gb11inches.Controls.Add(Me.btnMinusLM)
-        Me.gb11inches.Controls.Add(Me.btnPlusLH)
-        Me.gb11inches.Controls.Add(Me.btnMinusLH)
-        Me.gb11inches.Controls.Add(Me.btnPlusMD)
-        Me.gb11inches.Controls.Add(Me.btnMinusMD)
-        Me.gb11inches.Controls.Add(Me.lblGulay4)
-        Me.gb11inches.Controls.Add(Me.lblGulay3)
-        Me.gb11inches.Controls.Add(Me.lblGulay2)
-        Me.gb11inches.Controls.Add(Me.lblGulay1)
+        Me.gb11inches.Controls.Add(Me.txtGreenGarden)
+        Me.gb11inches.Controls.Add(Me.txtMushroom)
+        Me.gb11inches.Controls.Add(Me.txtVeggieSupreme)
+        Me.gb11inches.Controls.Add(Me.txtMargherita)
+        Me.gb11inches.Controls.Add(Me.btnPlusGG)
+        Me.gb11inches.Controls.Add(Me.btnMinusGG)
+        Me.gb11inches.Controls.Add(Me.btnPlusMU)
+        Me.gb11inches.Controls.Add(Me.btnMinusMU)
+        Me.gb11inches.Controls.Add(Me.btnPlusVS)
+        Me.gb11inches.Controls.Add(Me.btnMinusVS)
+        Me.gb11inches.Controls.Add(Me.btnPlusMG)
+        Me.gb11inches.Controls.Add(Me.btnMinusMG)
+        Me.gb11inches.Controls.Add(Me.GreenGarden)
+        Me.gb11inches.Controls.Add(Me.Mushroom)
+        Me.gb11inches.Controls.Add(Me.VeggieSupreme)
+        Me.gb11inches.Controls.Add(Me.Margherita)
         Me.gb11inches.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.gb11inches.Location = New System.Drawing.Point(12, 99)
         Me.gb11inches.Name = "gb11inches"
         Me.gb11inches.Size = New System.Drawing.Size(277, 169)
         Me.gb11inches.TabIndex = 0
         Me.gb11inches.TabStop = False
-        Me.gb11inches.Text = "Gulay 1 - P220"
+        Me.gb11inches.Text = "Gulay 1 Set - P1120"
         '
-        'txtThree
+        'txtGreenGarden
         '
-        Me.txtThree.Location = New System.Drawing.Point(190, 130)
-        Me.txtThree.Name = "txtThree"
-        Me.txtThree.Size = New System.Drawing.Size(41, 22)
-        Me.txtThree.TabIndex = 15
-        Me.txtThree.Text = "0"
-        Me.txtThree.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txtGreenGarden.Location = New System.Drawing.Point(190, 130)
+        Me.txtGreenGarden.Name = "txtGreenGarden"
+        Me.txtGreenGarden.Size = New System.Drawing.Size(41, 22)
+        Me.txtGreenGarden.TabIndex = 15
+        Me.txtGreenGarden.Text = "0"
+        Me.txtGreenGarden.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'txtLuncheon
+        'txtMushroom
         '
-        Me.txtLuncheon.Location = New System.Drawing.Point(190, 95)
-        Me.txtLuncheon.Name = "txtLuncheon"
-        Me.txtLuncheon.Size = New System.Drawing.Size(41, 22)
-        Me.txtLuncheon.TabIndex = 14
-        Me.txtLuncheon.Text = "0"
-        Me.txtLuncheon.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txtMushroom.Location = New System.Drawing.Point(190, 95)
+        Me.txtMushroom.Name = "txtMushroom"
+        Me.txtMushroom.Size = New System.Drawing.Size(41, 22)
+        Me.txtMushroom.TabIndex = 14
+        Me.txtMushroom.Text = "0"
+        Me.txtMushroom.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'txtLoaded
+        'txtVeggieSupreme
         '
-        Me.txtLoaded.Location = New System.Drawing.Point(190, 67)
-        Me.txtLoaded.Name = "txtLoaded"
-        Me.txtLoaded.Size = New System.Drawing.Size(41, 22)
-        Me.txtLoaded.TabIndex = 13
-        Me.txtLoaded.Text = "0"
-        Me.txtLoaded.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txtVeggieSupreme.Location = New System.Drawing.Point(190, 67)
+        Me.txtVeggieSupreme.Name = "txtVeggieSupreme"
+        Me.txtVeggieSupreme.Size = New System.Drawing.Size(41, 22)
+        Me.txtVeggieSupreme.TabIndex = 13
+        Me.txtVeggieSupreme.Text = "0"
+        Me.txtVeggieSupreme.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'txtMeatlovers
+        'txtMargherita
         '
-        Me.txtMeatlovers.Location = New System.Drawing.Point(190, 34)
-        Me.txtMeatlovers.Name = "txtMeatlovers"
-        Me.txtMeatlovers.Size = New System.Drawing.Size(41, 22)
-        Me.txtMeatlovers.TabIndex = 12
-        Me.txtMeatlovers.Text = "0"
-        Me.txtMeatlovers.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txtMargherita.Location = New System.Drawing.Point(190, 34)
+        Me.txtMargherita.Name = "txtMargherita"
+        Me.txtMargherita.Size = New System.Drawing.Size(41, 22)
+        Me.txtMargherita.TabIndex = 12
+        Me.txtMargherita.Text = "0"
+        Me.txtMargherita.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'btnPlusTK
+        'btnPlusGG
         '
-        Me.btnPlusTK.Location = New System.Drawing.Point(237, 128)
-        Me.btnPlusTK.Name = "btnPlusTK"
-        Me.btnPlusTK.Size = New System.Drawing.Size(32, 23)
-        Me.btnPlusTK.TabIndex = 11
-        Me.btnPlusTK.Text = "+"
-        Me.btnPlusTK.UseVisualStyleBackColor = True
+        Me.btnPlusGG.Location = New System.Drawing.Point(237, 128)
+        Me.btnPlusGG.Name = "btnPlusGG"
+        Me.btnPlusGG.Size = New System.Drawing.Size(32, 23)
+        Me.btnPlusGG.TabIndex = 11
+        Me.btnPlusGG.Text = "+"
+        Me.btnPlusGG.UseVisualStyleBackColor = True
         '
-        'btnMinusTK
+        'btnMinusGG
         '
-        Me.btnMinusTK.Location = New System.Drawing.Point(153, 128)
-        Me.btnMinusTK.Name = "btnMinusTK"
-        Me.btnMinusTK.Size = New System.Drawing.Size(32, 23)
-        Me.btnMinusTK.TabIndex = 10
-        Me.btnMinusTK.Text = "-"
-        Me.btnMinusTK.UseVisualStyleBackColor = True
+        Me.btnMinusGG.Location = New System.Drawing.Point(153, 128)
+        Me.btnMinusGG.Name = "btnMinusGG"
+        Me.btnMinusGG.Size = New System.Drawing.Size(32, 23)
+        Me.btnMinusGG.TabIndex = 10
+        Me.btnMinusGG.Text = "-"
+        Me.btnMinusGG.UseVisualStyleBackColor = True
         '
-        'btnPlusLM
+        'btnPlusMU
         '
-        Me.btnPlusLM.Location = New System.Drawing.Point(237, 95)
-        Me.btnPlusLM.Name = "btnPlusLM"
-        Me.btnPlusLM.Size = New System.Drawing.Size(32, 23)
-        Me.btnPlusLM.TabIndex = 9
-        Me.btnPlusLM.Text = "+"
-        Me.btnPlusLM.UseVisualStyleBackColor = True
+        Me.btnPlusMU.Location = New System.Drawing.Point(237, 95)
+        Me.btnPlusMU.Name = "btnPlusMU"
+        Me.btnPlusMU.Size = New System.Drawing.Size(32, 23)
+        Me.btnPlusMU.TabIndex = 9
+        Me.btnPlusMU.Text = "+"
+        Me.btnPlusMU.UseVisualStyleBackColor = True
         '
-        'btnMinusLM
+        'btnMinusMU
         '
-        Me.btnMinusLM.Location = New System.Drawing.Point(153, 95)
-        Me.btnMinusLM.Name = "btnMinusLM"
-        Me.btnMinusLM.Size = New System.Drawing.Size(32, 23)
-        Me.btnMinusLM.TabIndex = 8
-        Me.btnMinusLM.Text = "-"
-        Me.btnMinusLM.UseVisualStyleBackColor = True
+        Me.btnMinusMU.Location = New System.Drawing.Point(153, 95)
+        Me.btnMinusMU.Name = "btnMinusMU"
+        Me.btnMinusMU.Size = New System.Drawing.Size(32, 23)
+        Me.btnMinusMU.TabIndex = 8
+        Me.btnMinusMU.Text = "-"
+        Me.btnMinusMU.UseVisualStyleBackColor = True
         '
-        'btnPlusLH
+        'btnPlusVS
         '
-        Me.btnPlusLH.Location = New System.Drawing.Point(237, 65)
-        Me.btnPlusLH.Name = "btnPlusLH"
-        Me.btnPlusLH.Size = New System.Drawing.Size(32, 23)
-        Me.btnPlusLH.TabIndex = 7
-        Me.btnPlusLH.Text = "+"
-        Me.btnPlusLH.UseVisualStyleBackColor = True
+        Me.btnPlusVS.Location = New System.Drawing.Point(237, 65)
+        Me.btnPlusVS.Name = "btnPlusVS"
+        Me.btnPlusVS.Size = New System.Drawing.Size(32, 23)
+        Me.btnPlusVS.TabIndex = 7
+        Me.btnPlusVS.Text = "+"
+        Me.btnPlusVS.UseVisualStyleBackColor = True
         '
-        'btnMinusLH
+        'btnMinusVS
         '
-        Me.btnMinusLH.Location = New System.Drawing.Point(153, 65)
-        Me.btnMinusLH.Name = "btnMinusLH"
-        Me.btnMinusLH.Size = New System.Drawing.Size(32, 23)
-        Me.btnMinusLH.TabIndex = 6
-        Me.btnMinusLH.Text = "-"
-        Me.btnMinusLH.UseVisualStyleBackColor = True
+        Me.btnMinusVS.Location = New System.Drawing.Point(153, 65)
+        Me.btnMinusVS.Name = "btnMinusVS"
+        Me.btnMinusVS.Size = New System.Drawing.Size(32, 23)
+        Me.btnMinusVS.TabIndex = 6
+        Me.btnMinusVS.Text = "-"
+        Me.btnMinusVS.UseVisualStyleBackColor = True
         '
-        'btnPlusMD
+        'btnPlusMG
         '
-        Me.btnPlusMD.Location = New System.Drawing.Point(237, 32)
-        Me.btnPlusMD.Name = "btnPlusMD"
-        Me.btnPlusMD.Size = New System.Drawing.Size(32, 23)
-        Me.btnPlusMD.TabIndex = 5
-        Me.btnPlusMD.Text = "+"
-        Me.btnPlusMD.UseVisualStyleBackColor = True
+        Me.btnPlusMG.Location = New System.Drawing.Point(237, 32)
+        Me.btnPlusMG.Name = "btnPlusMG"
+        Me.btnPlusMG.Size = New System.Drawing.Size(32, 23)
+        Me.btnPlusMG.TabIndex = 5
+        Me.btnPlusMG.Text = "+"
+        Me.btnPlusMG.UseVisualStyleBackColor = True
         '
-        'btnMinusMD
+        'btnMinusMG
         '
-        Me.btnMinusMD.Location = New System.Drawing.Point(153, 32)
-        Me.btnMinusMD.Name = "btnMinusMD"
-        Me.btnMinusMD.Size = New System.Drawing.Size(32, 23)
-        Me.btnMinusMD.TabIndex = 4
-        Me.btnMinusMD.Text = "-"
-        Me.btnMinusMD.UseVisualStyleBackColor = True
+        Me.btnMinusMG.Location = New System.Drawing.Point(153, 32)
+        Me.btnMinusMG.Name = "btnMinusMG"
+        Me.btnMinusMG.Size = New System.Drawing.Size(32, 23)
+        Me.btnMinusMG.TabIndex = 4
+        Me.btnMinusMG.Text = "-"
+        Me.btnMinusMG.UseVisualStyleBackColor = True
         '
-        'lblGulay4
+        'GreenGarden
         '
-        Me.lblGulay4.AutoSize = True
-        Me.lblGulay4.Location = New System.Drawing.Point(6, 133)
-        Me.lblGulay4.Name = "lblGulay4"
-        Me.lblGulay4.Size = New System.Drawing.Size(55, 16)
-        Me.lblGulay4.TabIndex = 3
-        Me.lblGulay4.Text = "Gulay4"
+        Me.GreenGarden.AutoSize = True
+        Me.GreenGarden.Location = New System.Drawing.Point(6, 133)
+        Me.GreenGarden.Name = "GreenGarden"
+        Me.GreenGarden.Size = New System.Drawing.Size(104, 16)
+        Me.GreenGarden.TabIndex = 3
+        Me.GreenGarden.Text = "Green Garden"
         '
-        'lblGulay3
+        'Mushroom
         '
-        Me.lblGulay3.AutoSize = True
-        Me.lblGulay3.Location = New System.Drawing.Point(6, 100)
-        Me.lblGulay3.Name = "lblGulay3"
-        Me.lblGulay3.Size = New System.Drawing.Size(59, 16)
-        Me.lblGulay3.TabIndex = 2
-        Me.lblGulay3.Text = "Gulay 3"
+        Me.Mushroom.AutoSize = True
+        Me.Mushroom.Location = New System.Drawing.Point(6, 100)
+        Me.Mushroom.Name = "Mushroom"
+        Me.Mushroom.Size = New System.Drawing.Size(131, 16)
+        Me.Mushroom.TabIndex = 2
+        Me.Mushroom.Text = "Mushroom Delight"
         '
-        'lblGulay2
+        'VeggieSupreme
         '
-        Me.lblGulay2.AutoSize = True
-        Me.lblGulay2.Location = New System.Drawing.Point(6, 70)
-        Me.lblGulay2.Name = "lblGulay2"
-        Me.lblGulay2.Size = New System.Drawing.Size(59, 16)
-        Me.lblGulay2.TabIndex = 1
-        Me.lblGulay2.Text = "Gulay 2"
+        Me.VeggieSupreme.AutoSize = True
+        Me.VeggieSupreme.Location = New System.Drawing.Point(6, 70)
+        Me.VeggieSupreme.Name = "VeggieSupreme"
+        Me.VeggieSupreme.Size = New System.Drawing.Size(123, 16)
+        Me.VeggieSupreme.TabIndex = 1
+        Me.VeggieSupreme.Text = "Veggie Supreme"
         '
-        'lblGulay1
+        'Margherita
         '
-        Me.lblGulay1.AutoSize = True
-        Me.lblGulay1.Location = New System.Drawing.Point(6, 37)
-        Me.lblGulay1.Name = "lblGulay1"
-        Me.lblGulay1.Size = New System.Drawing.Size(59, 16)
-        Me.lblGulay1.TabIndex = 0
-        Me.lblGulay1.Text = "Gulay 1"
+        Me.Margherita.AutoSize = True
+        Me.Margherita.Location = New System.Drawing.Point(6, 37)
+        Me.Margherita.Name = "Margherita"
+        Me.Margherita.Size = New System.Drawing.Size(81, 16)
+        Me.Margherita.TabIndex = 0
+        Me.Margherita.Text = "Margherita"
         '
         'lblPizza
         '
@@ -287,193 +287,193 @@ Partial Class frm
         'gbGulayset2
         '
         Me.gbGulayset2.BackColor = System.Drawing.Color.Transparent
-        Me.gbGulayset2.Controls.Add(Me.txt2Three)
-        Me.gbGulayset2.Controls.Add(Me.txt2Luncheon)
-        Me.gbGulayset2.Controls.Add(Me.txt2Loaded)
-        Me.gbGulayset2.Controls.Add(Me.txt2Meatlovers)
-        Me.gbGulayset2.Controls.Add(Me.btn2PlusTK)
-        Me.gbGulayset2.Controls.Add(Me.btn2MinusTK)
-        Me.gbGulayset2.Controls.Add(Me.btn2PlusLM)
-        Me.gbGulayset2.Controls.Add(Me.btn2MinusLM)
-        Me.gbGulayset2.Controls.Add(Me.btn2PlusLH)
-        Me.gbGulayset2.Controls.Add(Me.btn2MinusLH)
-        Me.gbGulayset2.Controls.Add(Me.btn2PlusMD)
-        Me.gbGulayset2.Controls.Add(Me.btn2MinusMD)
-        Me.gbGulayset2.Controls.Add(Me.lblGulay8)
-        Me.gbGulayset2.Controls.Add(Me.lbl2Gulay7)
-        Me.gbGulayset2.Controls.Add(Me.lbl2Gulay6)
-        Me.gbGulayset2.Controls.Add(Me.lbl2Meatlovers)
+        Me.gbGulayset2.Controls.Add(Me.txt2DriedFruit)
+        Me.gbGulayset2.Controls.Add(Me.txt2Tempeh)
+        Me.gbGulayset2.Controls.Add(Me.txt2Hummus)
+        Me.gbGulayset2.Controls.Add(Me.txt2Quinoa)
+        Me.gbGulayset2.Controls.Add(Me.btn2PlusDF)
+        Me.gbGulayset2.Controls.Add(Me.btn2MinusDF)
+        Me.gbGulayset2.Controls.Add(Me.btn2PlusTempeh)
+        Me.gbGulayset2.Controls.Add(Me.btn2MinusTempeh)
+        Me.gbGulayset2.Controls.Add(Me.btn2PlusHummus)
+        Me.gbGulayset2.Controls.Add(Me.btn2MinusHummus)
+        Me.gbGulayset2.Controls.Add(Me.btn2PlusQuinoa)
+        Me.gbGulayset2.Controls.Add(Me.btn2MinusQuinoa)
+        Me.gbGulayset2.Controls.Add(Me.lblDriedFruit)
+        Me.gbGulayset2.Controls.Add(Me.lbl2Tempeh)
+        Me.gbGulayset2.Controls.Add(Me.lbl2Hummus)
+        Me.gbGulayset2.Controls.Add(Me.lbl2Quinoa)
         Me.gbGulayset2.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.gbGulayset2.Location = New System.Drawing.Point(295, 99)
         Me.gbGulayset2.Name = "gbGulayset2"
         Me.gbGulayset2.Size = New System.Drawing.Size(268, 169)
         Me.gbGulayset2.TabIndex = 2
         Me.gbGulayset2.TabStop = False
-        Me.gbGulayset2.Text = "Gulay Set 2 - P190"
+        Me.gbGulayset2.Text = "Gulay Set 2 - P990"
         '
-        'txt2Three
+        'txt2DriedFruit
         '
-        Me.txt2Three.Location = New System.Drawing.Point(186, 126)
-        Me.txt2Three.Name = "txt2Three"
-        Me.txt2Three.Size = New System.Drawing.Size(41, 22)
-        Me.txt2Three.TabIndex = 16
-        Me.txt2Three.Text = "0"
-        Me.txt2Three.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txt2DriedFruit.Location = New System.Drawing.Point(186, 126)
+        Me.txt2DriedFruit.Name = "txt2DriedFruit"
+        Me.txt2DriedFruit.Size = New System.Drawing.Size(41, 22)
+        Me.txt2DriedFruit.TabIndex = 16
+        Me.txt2DriedFruit.Text = "0"
+        Me.txt2DriedFruit.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'txt2Luncheon
+        'txt2Tempeh
         '
-        Me.txt2Luncheon.Location = New System.Drawing.Point(186, 94)
-        Me.txt2Luncheon.Name = "txt2Luncheon"
-        Me.txt2Luncheon.Size = New System.Drawing.Size(41, 22)
-        Me.txt2Luncheon.TabIndex = 15
-        Me.txt2Luncheon.Text = "0"
-        Me.txt2Luncheon.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txt2Tempeh.Location = New System.Drawing.Point(186, 94)
+        Me.txt2Tempeh.Name = "txt2Tempeh"
+        Me.txt2Tempeh.Size = New System.Drawing.Size(41, 22)
+        Me.txt2Tempeh.TabIndex = 15
+        Me.txt2Tempeh.Text = "0"
+        Me.txt2Tempeh.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'txt2Loaded
+        'txt2Hummus
         '
-        Me.txt2Loaded.Location = New System.Drawing.Point(186, 64)
-        Me.txt2Loaded.Name = "txt2Loaded"
-        Me.txt2Loaded.Size = New System.Drawing.Size(41, 22)
-        Me.txt2Loaded.TabIndex = 14
-        Me.txt2Loaded.Text = "0"
-        Me.txt2Loaded.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txt2Hummus.Location = New System.Drawing.Point(186, 64)
+        Me.txt2Hummus.Name = "txt2Hummus"
+        Me.txt2Hummus.Size = New System.Drawing.Size(41, 22)
+        Me.txt2Hummus.TabIndex = 14
+        Me.txt2Hummus.Text = "0"
+        Me.txt2Hummus.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'txt2Meatlovers
+        'txt2Quinoa
         '
-        Me.txt2Meatlovers.Location = New System.Drawing.Point(186, 34)
-        Me.txt2Meatlovers.Name = "txt2Meatlovers"
-        Me.txt2Meatlovers.Size = New System.Drawing.Size(41, 22)
-        Me.txt2Meatlovers.TabIndex = 13
-        Me.txt2Meatlovers.Text = "0"
-        Me.txt2Meatlovers.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txt2Quinoa.Location = New System.Drawing.Point(186, 34)
+        Me.txt2Quinoa.Name = "txt2Quinoa"
+        Me.txt2Quinoa.Size = New System.Drawing.Size(41, 22)
+        Me.txt2Quinoa.TabIndex = 13
+        Me.txt2Quinoa.Text = "0"
+        Me.txt2Quinoa.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'btn2PlusTK
+        'btn2PlusDF
         '
-        Me.btn2PlusTK.Location = New System.Drawing.Point(233, 126)
-        Me.btn2PlusTK.Name = "btn2PlusTK"
-        Me.btn2PlusTK.Size = New System.Drawing.Size(27, 23)
-        Me.btn2PlusTK.TabIndex = 12
-        Me.btn2PlusTK.Text = "+"
-        Me.btn2PlusTK.UseVisualStyleBackColor = True
+        Me.btn2PlusDF.Location = New System.Drawing.Point(233, 126)
+        Me.btn2PlusDF.Name = "btn2PlusDF"
+        Me.btn2PlusDF.Size = New System.Drawing.Size(27, 23)
+        Me.btn2PlusDF.TabIndex = 12
+        Me.btn2PlusDF.Text = "+"
+        Me.btn2PlusDF.UseVisualStyleBackColor = True
         '
-        'btn2MinusTK
+        'btn2MinusDF
         '
-        Me.btn2MinusTK.Location = New System.Drawing.Point(153, 127)
-        Me.btn2MinusTK.Name = "btn2MinusTK"
-        Me.btn2MinusTK.Size = New System.Drawing.Size(27, 23)
-        Me.btn2MinusTK.TabIndex = 11
-        Me.btn2MinusTK.Text = "-"
-        Me.btn2MinusTK.UseVisualStyleBackColor = True
+        Me.btn2MinusDF.Location = New System.Drawing.Point(153, 127)
+        Me.btn2MinusDF.Name = "btn2MinusDF"
+        Me.btn2MinusDF.Size = New System.Drawing.Size(27, 23)
+        Me.btn2MinusDF.TabIndex = 11
+        Me.btn2MinusDF.Text = "-"
+        Me.btn2MinusDF.UseVisualStyleBackColor = True
         '
-        'btn2PlusLM
+        'btn2PlusTempeh
         '
-        Me.btn2PlusLM.Location = New System.Drawing.Point(233, 93)
-        Me.btn2PlusLM.Name = "btn2PlusLM"
-        Me.btn2PlusLM.Size = New System.Drawing.Size(27, 23)
-        Me.btn2PlusLM.TabIndex = 10
-        Me.btn2PlusLM.Text = "+"
-        Me.btn2PlusLM.UseVisualStyleBackColor = True
+        Me.btn2PlusTempeh.Location = New System.Drawing.Point(233, 93)
+        Me.btn2PlusTempeh.Name = "btn2PlusTempeh"
+        Me.btn2PlusTempeh.Size = New System.Drawing.Size(27, 23)
+        Me.btn2PlusTempeh.TabIndex = 10
+        Me.btn2PlusTempeh.Text = "+"
+        Me.btn2PlusTempeh.UseVisualStyleBackColor = True
         '
-        'btn2MinusLM
+        'btn2MinusTempeh
         '
-        Me.btn2MinusLM.Location = New System.Drawing.Point(153, 94)
-        Me.btn2MinusLM.Name = "btn2MinusLM"
-        Me.btn2MinusLM.Size = New System.Drawing.Size(27, 24)
-        Me.btn2MinusLM.TabIndex = 9
-        Me.btn2MinusLM.Text = "-"
-        Me.btn2MinusLM.UseVisualStyleBackColor = True
+        Me.btn2MinusTempeh.Location = New System.Drawing.Point(153, 94)
+        Me.btn2MinusTempeh.Name = "btn2MinusTempeh"
+        Me.btn2MinusTempeh.Size = New System.Drawing.Size(27, 24)
+        Me.btn2MinusTempeh.TabIndex = 9
+        Me.btn2MinusTempeh.Text = "-"
+        Me.btn2MinusTempeh.UseVisualStyleBackColor = True
         '
-        'btn2PlusLH
+        'btn2PlusHummus
         '
-        Me.btn2PlusLH.Location = New System.Drawing.Point(233, 65)
-        Me.btn2PlusLH.Name = "btn2PlusLH"
-        Me.btn2PlusLH.Size = New System.Drawing.Size(27, 23)
-        Me.btn2PlusLH.TabIndex = 8
-        Me.btn2PlusLH.Text = "+"
-        Me.btn2PlusLH.UseVisualStyleBackColor = True
+        Me.btn2PlusHummus.Location = New System.Drawing.Point(233, 65)
+        Me.btn2PlusHummus.Name = "btn2PlusHummus"
+        Me.btn2PlusHummus.Size = New System.Drawing.Size(27, 23)
+        Me.btn2PlusHummus.TabIndex = 8
+        Me.btn2PlusHummus.Text = "+"
+        Me.btn2PlusHummus.UseVisualStyleBackColor = True
         '
-        'btn2MinusLH
+        'btn2MinusHummus
         '
-        Me.btn2MinusLH.Location = New System.Drawing.Point(153, 65)
-        Me.btn2MinusLH.Name = "btn2MinusLH"
-        Me.btn2MinusLH.Size = New System.Drawing.Size(27, 23)
-        Me.btn2MinusLH.TabIndex = 7
-        Me.btn2MinusLH.Text = "-"
-        Me.btn2MinusLH.UseVisualStyleBackColor = True
+        Me.btn2MinusHummus.Location = New System.Drawing.Point(153, 65)
+        Me.btn2MinusHummus.Name = "btn2MinusHummus"
+        Me.btn2MinusHummus.Size = New System.Drawing.Size(27, 23)
+        Me.btn2MinusHummus.TabIndex = 7
+        Me.btn2MinusHummus.Text = "-"
+        Me.btn2MinusHummus.UseVisualStyleBackColor = True
         '
-        'btn2PlusMD
+        'btn2PlusQuinoa
         '
-        Me.btn2PlusMD.Location = New System.Drawing.Point(233, 32)
-        Me.btn2PlusMD.Name = "btn2PlusMD"
-        Me.btn2PlusMD.Size = New System.Drawing.Size(27, 23)
-        Me.btn2PlusMD.TabIndex = 6
-        Me.btn2PlusMD.Text = "+"
-        Me.btn2PlusMD.UseVisualStyleBackColor = True
+        Me.btn2PlusQuinoa.Location = New System.Drawing.Point(233, 32)
+        Me.btn2PlusQuinoa.Name = "btn2PlusQuinoa"
+        Me.btn2PlusQuinoa.Size = New System.Drawing.Size(27, 23)
+        Me.btn2PlusQuinoa.TabIndex = 6
+        Me.btn2PlusQuinoa.Text = "+"
+        Me.btn2PlusQuinoa.UseVisualStyleBackColor = True
         '
-        'btn2MinusMD
+        'btn2MinusQuinoa
         '
-        Me.btn2MinusMD.Location = New System.Drawing.Point(153, 32)
-        Me.btn2MinusMD.Name = "btn2MinusMD"
-        Me.btn2MinusMD.Size = New System.Drawing.Size(27, 23)
-        Me.btn2MinusMD.TabIndex = 4
-        Me.btn2MinusMD.Text = "-"
-        Me.btn2MinusMD.UseVisualStyleBackColor = True
+        Me.btn2MinusQuinoa.Location = New System.Drawing.Point(153, 32)
+        Me.btn2MinusQuinoa.Name = "btn2MinusQuinoa"
+        Me.btn2MinusQuinoa.Size = New System.Drawing.Size(27, 23)
+        Me.btn2MinusQuinoa.TabIndex = 4
+        Me.btn2MinusQuinoa.Text = "-"
+        Me.btn2MinusQuinoa.UseVisualStyleBackColor = True
         '
-        'lblGulay8
+        'lblDriedFruit
         '
-        Me.lblGulay8.AutoSize = True
-        Me.lblGulay8.Location = New System.Drawing.Point(6, 133)
-        Me.lblGulay8.Name = "lblGulay8"
-        Me.lblGulay8.Size = New System.Drawing.Size(59, 16)
-        Me.lblGulay8.TabIndex = 3
-        Me.lblGulay8.Text = "Gulay 8"
+        Me.lblDriedFruit.AutoSize = True
+        Me.lblDriedFruit.Location = New System.Drawing.Point(6, 133)
+        Me.lblDriedFruit.Name = "lblDriedFruit"
+        Me.lblDriedFruit.Size = New System.Drawing.Size(79, 16)
+        Me.lblDriedFruit.TabIndex = 3
+        Me.lblDriedFruit.Text = "Dried Fruit"
         '
-        'lbl2Gulay7
+        'lbl2Tempeh
         '
-        Me.lbl2Gulay7.AutoSize = True
-        Me.lbl2Gulay7.Location = New System.Drawing.Point(6, 100)
-        Me.lbl2Gulay7.Name = "lbl2Gulay7"
-        Me.lbl2Gulay7.Size = New System.Drawing.Size(59, 16)
-        Me.lbl2Gulay7.TabIndex = 2
-        Me.lbl2Gulay7.Text = "Gulay 7"
+        Me.lbl2Tempeh.AutoSize = True
+        Me.lbl2Tempeh.Location = New System.Drawing.Point(6, 100)
+        Me.lbl2Tempeh.Name = "lbl2Tempeh"
+        Me.lbl2Tempeh.Size = New System.Drawing.Size(64, 16)
+        Me.lbl2Tempeh.TabIndex = 2
+        Me.lbl2Tempeh.Text = "Tempeh"
         '
-        'lbl2Gulay6
+        'lbl2Hummus
         '
-        Me.lbl2Gulay6.AutoSize = True
-        Me.lbl2Gulay6.Location = New System.Drawing.Point(6, 70)
-        Me.lbl2Gulay6.Name = "lbl2Gulay6"
-        Me.lbl2Gulay6.Size = New System.Drawing.Size(59, 16)
-        Me.lbl2Gulay6.TabIndex = 1
-        Me.lbl2Gulay6.Text = "Gulay 6"
+        Me.lbl2Hummus.AutoSize = True
+        Me.lbl2Hummus.Location = New System.Drawing.Point(6, 70)
+        Me.lbl2Hummus.Name = "lbl2Hummus"
+        Me.lbl2Hummus.Size = New System.Drawing.Size(66, 16)
+        Me.lbl2Hummus.TabIndex = 1
+        Me.lbl2Hummus.Text = "Hummus"
         '
-        'lbl2Meatlovers
+        'lbl2Quinoa
         '
-        Me.lbl2Meatlovers.AutoSize = True
-        Me.lbl2Meatlovers.Location = New System.Drawing.Point(6, 37)
-        Me.lbl2Meatlovers.Name = "lbl2Meatlovers"
-        Me.lbl2Meatlovers.Size = New System.Drawing.Size(59, 16)
-        Me.lbl2Meatlovers.TabIndex = 0
-        Me.lbl2Meatlovers.Text = "Gulay 5"
+        Me.lbl2Quinoa.AutoSize = True
+        Me.lbl2Quinoa.Location = New System.Drawing.Point(6, 37)
+        Me.lbl2Quinoa.Name = "lbl2Quinoa"
+        Me.lbl2Quinoa.Size = New System.Drawing.Size(56, 16)
+        Me.lbl2Quinoa.TabIndex = 0
+        Me.lbl2Quinoa.Text = "Quinoa"
         '
         'AddOn
         '
         Me.AddOn.BackColor = System.Drawing.Color.Transparent
-        Me.AddOn.Controls.Add(Me.btnPlusVegies)
-        Me.AddOn.Controls.Add(Me.btnPlusHotdog)
-        Me.AddOn.Controls.Add(Me.btnPlusExtraspice2)
-        Me.AddOn.Controls.Add(Me.btnPlusExtraSpice1)
-        Me.AddOn.Controls.Add(Me.txtVegies)
-        Me.AddOn.Controls.Add(Me.txtHotdog)
-        Me.AddOn.Controls.Add(Me.txtMeat)
-        Me.AddOn.Controls.Add(Me.txtExtraSpice1)
-        Me.AddOn.Controls.Add(Me.btnMinusVegies)
-        Me.AddOn.Controls.Add(Me.btnMinusHotdog)
-        Me.AddOn.Controls.Add(Me.btnMinusMeat)
-        Me.AddOn.Controls.Add(Me.btnMinusExtraSpice)
-        Me.AddOn.Controls.Add(Me.ExtraVegies)
-        Me.AddOn.Controls.Add(Me.Extraspice3)
-        Me.AddOn.Controls.Add(Me.Extraspice2)
-        Me.AddOn.Controls.Add(Me.Extraspice1)
+        Me.AddOn.Controls.Add(Me.btnPlusMushrooms)
+        Me.AddOn.Controls.Add(Me.btnBellpeppers)
+        Me.AddOn.Controls.Add(Me.btnPlusOlives)
+        Me.AddOn.Controls.Add(Me.btnPlusVeganCheese)
+        Me.AddOn.Controls.Add(Me.txtMushrooms)
+        Me.AddOn.Controls.Add(Me.txtBellPeppers)
+        Me.AddOn.Controls.Add(Me.txtOlives)
+        Me.AddOn.Controls.Add(Me.txtVeganCheese)
+        Me.AddOn.Controls.Add(Me.btnMushrooms)
+        Me.AddOn.Controls.Add(Me.btnBellpepper)
+        Me.AddOn.Controls.Add(Me.btnOlives)
+        Me.AddOn.Controls.Add(Me.btnMinusVeganCheese)
+        Me.AddOn.Controls.Add(Me.Mushrooms)
+        Me.AddOn.Controls.Add(Me.BellPeppers)
+        Me.AddOn.Controls.Add(Me.Olives)
+        Me.AddOn.Controls.Add(Me.VeganCheese)
         Me.AddOn.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.AddOn.Location = New System.Drawing.Point(569, 99)
         Me.AddOn.Name = "AddOn"
@@ -482,165 +482,165 @@ Partial Class frm
         Me.AddOn.TabStop = False
         Me.AddOn.Text = "Add-On - 20 "
         '
-        'btnPlusVegies
+        'btnPlusMushrooms
         '
-        Me.btnPlusVegies.Location = New System.Drawing.Point(190, 124)
-        Me.btnPlusVegies.Name = "btnPlusVegies"
-        Me.btnPlusVegies.Size = New System.Drawing.Size(25, 23)
-        Me.btnPlusVegies.TabIndex = 21
-        Me.btnPlusVegies.Text = "+"
-        Me.btnPlusVegies.UseVisualStyleBackColor = True
+        Me.btnPlusMushrooms.Location = New System.Drawing.Point(190, 124)
+        Me.btnPlusMushrooms.Name = "btnPlusMushrooms"
+        Me.btnPlusMushrooms.Size = New System.Drawing.Size(25, 23)
+        Me.btnPlusMushrooms.TabIndex = 21
+        Me.btnPlusMushrooms.Text = "+"
+        Me.btnPlusMushrooms.UseVisualStyleBackColor = True
         '
-        'btnPlusHotdog
+        'btnBellpeppers
         '
-        Me.btnPlusHotdog.Location = New System.Drawing.Point(190, 95)
-        Me.btnPlusHotdog.Name = "btnPlusHotdog"
-        Me.btnPlusHotdog.Size = New System.Drawing.Size(25, 23)
-        Me.btnPlusHotdog.TabIndex = 20
-        Me.btnPlusHotdog.Text = "+"
-        Me.btnPlusHotdog.UseVisualStyleBackColor = True
+        Me.btnBellpeppers.Location = New System.Drawing.Point(190, 95)
+        Me.btnBellpeppers.Name = "btnBellpeppers"
+        Me.btnBellpeppers.Size = New System.Drawing.Size(25, 23)
+        Me.btnBellpeppers.TabIndex = 20
+        Me.btnBellpeppers.Text = "+"
+        Me.btnBellpeppers.UseVisualStyleBackColor = True
         '
-        'btnPlusExtraspice2
+        'btnPlusOlives
         '
-        Me.btnPlusExtraspice2.Location = New System.Drawing.Point(190, 59)
-        Me.btnPlusExtraspice2.Name = "btnPlusExtraspice2"
-        Me.btnPlusExtraspice2.Size = New System.Drawing.Size(25, 23)
-        Me.btnPlusExtraspice2.TabIndex = 19
-        Me.btnPlusExtraspice2.Text = "+"
-        Me.btnPlusExtraspice2.UseVisualStyleBackColor = True
+        Me.btnPlusOlives.Location = New System.Drawing.Point(190, 59)
+        Me.btnPlusOlives.Name = "btnPlusOlives"
+        Me.btnPlusOlives.Size = New System.Drawing.Size(25, 23)
+        Me.btnPlusOlives.TabIndex = 19
+        Me.btnPlusOlives.Text = "+"
+        Me.btnPlusOlives.UseVisualStyleBackColor = True
         '
-        'btnPlusExtraSpice1
+        'btnPlusVeganCheese
         '
-        Me.btnPlusExtraSpice1.Location = New System.Drawing.Point(190, 30)
-        Me.btnPlusExtraSpice1.Name = "btnPlusExtraSpice1"
-        Me.btnPlusExtraSpice1.Size = New System.Drawing.Size(25, 23)
-        Me.btnPlusExtraSpice1.TabIndex = 18
-        Me.btnPlusExtraSpice1.Text = "+"
-        Me.btnPlusExtraSpice1.UseVisualStyleBackColor = True
+        Me.btnPlusVeganCheese.Location = New System.Drawing.Point(190, 30)
+        Me.btnPlusVeganCheese.Name = "btnPlusVeganCheese"
+        Me.btnPlusVeganCheese.Size = New System.Drawing.Size(25, 23)
+        Me.btnPlusVeganCheese.TabIndex = 18
+        Me.btnPlusVeganCheese.Text = "+"
+        Me.btnPlusVeganCheese.UseVisualStyleBackColor = True
         '
-        'txtVegies
+        'txtMushrooms
         '
-        Me.txtVegies.Location = New System.Drawing.Point(143, 124)
-        Me.txtVegies.Name = "txtVegies"
-        Me.txtVegies.Size = New System.Drawing.Size(41, 22)
-        Me.txtVegies.TabIndex = 17
-        Me.txtVegies.Text = "0"
-        Me.txtVegies.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txtMushrooms.Location = New System.Drawing.Point(143, 124)
+        Me.txtMushrooms.Name = "txtMushrooms"
+        Me.txtMushrooms.Size = New System.Drawing.Size(41, 22)
+        Me.txtMushrooms.TabIndex = 17
+        Me.txtMushrooms.Text = "0"
+        Me.txtMushrooms.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'txtHotdog
+        'txtBellPeppers
         '
-        Me.txtHotdog.Location = New System.Drawing.Point(143, 96)
-        Me.txtHotdog.Name = "txtHotdog"
-        Me.txtHotdog.Size = New System.Drawing.Size(41, 22)
-        Me.txtHotdog.TabIndex = 16
-        Me.txtHotdog.Text = "0"
-        Me.txtHotdog.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txtBellPeppers.Location = New System.Drawing.Point(143, 96)
+        Me.txtBellPeppers.Name = "txtBellPeppers"
+        Me.txtBellPeppers.Size = New System.Drawing.Size(41, 22)
+        Me.txtBellPeppers.TabIndex = 16
+        Me.txtBellPeppers.Text = "0"
+        Me.txtBellPeppers.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'txtMeat
+        'txtOlives
         '
-        Me.txtMeat.Location = New System.Drawing.Point(143, 61)
-        Me.txtMeat.Name = "txtMeat"
-        Me.txtMeat.Size = New System.Drawing.Size(41, 22)
-        Me.txtMeat.TabIndex = 15
-        Me.txtMeat.Text = "0"
-        Me.txtMeat.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txtOlives.Location = New System.Drawing.Point(143, 61)
+        Me.txtOlives.Name = "txtOlives"
+        Me.txtOlives.Size = New System.Drawing.Size(41, 22)
+        Me.txtOlives.TabIndex = 15
+        Me.txtOlives.Text = "0"
+        Me.txtOlives.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'txtExtraSpice1
+        'txtVeganCheese
         '
-        Me.txtExtraSpice1.Location = New System.Drawing.Point(143, 33)
-        Me.txtExtraSpice1.Name = "txtExtraSpice1"
-        Me.txtExtraSpice1.Size = New System.Drawing.Size(41, 22)
-        Me.txtExtraSpice1.TabIndex = 14
-        Me.txtExtraSpice1.Text = "0"
-        Me.txtExtraSpice1.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txtVeganCheese.Location = New System.Drawing.Point(143, 33)
+        Me.txtVeganCheese.Name = "txtVeganCheese"
+        Me.txtVeganCheese.Size = New System.Drawing.Size(41, 22)
+        Me.txtVeganCheese.TabIndex = 14
+        Me.txtVeganCheese.Text = "0"
+        Me.txtVeganCheese.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'btnMinusVegies
+        'btnMushrooms
         '
-        Me.btnMinusVegies.Location = New System.Drawing.Point(112, 123)
-        Me.btnMinusVegies.Name = "btnMinusVegies"
-        Me.btnMinusVegies.Size = New System.Drawing.Size(25, 23)
-        Me.btnMinusVegies.TabIndex = 7
-        Me.btnMinusVegies.Text = "-"
-        Me.btnMinusVegies.UseVisualStyleBackColor = True
+        Me.btnMushrooms.Location = New System.Drawing.Point(112, 123)
+        Me.btnMushrooms.Name = "btnMushrooms"
+        Me.btnMushrooms.Size = New System.Drawing.Size(25, 23)
+        Me.btnMushrooms.TabIndex = 7
+        Me.btnMushrooms.Text = "-"
+        Me.btnMushrooms.UseVisualStyleBackColor = True
         '
-        'btnMinusHotdog
+        'btnBellpepper
         '
-        Me.btnMinusHotdog.Location = New System.Drawing.Point(112, 96)
-        Me.btnMinusHotdog.Name = "btnMinusHotdog"
-        Me.btnMinusHotdog.Size = New System.Drawing.Size(25, 23)
-        Me.btnMinusHotdog.TabIndex = 6
-        Me.btnMinusHotdog.Text = "-"
-        Me.btnMinusHotdog.UseVisualStyleBackColor = True
+        Me.btnBellpepper.Location = New System.Drawing.Point(112, 96)
+        Me.btnBellpepper.Name = "btnBellpepper"
+        Me.btnBellpepper.Size = New System.Drawing.Size(25, 23)
+        Me.btnBellpepper.TabIndex = 6
+        Me.btnBellpepper.Text = "-"
+        Me.btnBellpepper.UseVisualStyleBackColor = True
         '
-        'btnMinusMeat
+        'btnOlives
         '
-        Me.btnMinusMeat.Location = New System.Drawing.Point(112, 61)
-        Me.btnMinusMeat.Name = "btnMinusMeat"
-        Me.btnMinusMeat.Size = New System.Drawing.Size(25, 23)
-        Me.btnMinusMeat.TabIndex = 5
-        Me.btnMinusMeat.Text = "-"
-        Me.btnMinusMeat.UseVisualStyleBackColor = True
+        Me.btnOlives.Location = New System.Drawing.Point(112, 61)
+        Me.btnOlives.Name = "btnOlives"
+        Me.btnOlives.Size = New System.Drawing.Size(25, 23)
+        Me.btnOlives.TabIndex = 5
+        Me.btnOlives.Text = "-"
+        Me.btnOlives.UseVisualStyleBackColor = True
         '
-        'btnMinusExtraSpice
+        'btnMinusVeganCheese
         '
-        Me.btnMinusExtraSpice.Location = New System.Drawing.Point(112, 30)
-        Me.btnMinusExtraSpice.Name = "btnMinusExtraSpice"
-        Me.btnMinusExtraSpice.Size = New System.Drawing.Size(25, 23)
-        Me.btnMinusExtraSpice.TabIndex = 4
-        Me.btnMinusExtraSpice.Text = "-"
-        Me.btnMinusExtraSpice.UseVisualStyleBackColor = True
+        Me.btnMinusVeganCheese.Location = New System.Drawing.Point(112, 30)
+        Me.btnMinusVeganCheese.Name = "btnMinusVeganCheese"
+        Me.btnMinusVeganCheese.Size = New System.Drawing.Size(25, 23)
+        Me.btnMinusVeganCheese.TabIndex = 4
+        Me.btnMinusVeganCheese.Text = "-"
+        Me.btnMinusVeganCheese.UseVisualStyleBackColor = True
         '
-        'ExtraVegies
+        'Mushrooms
         '
-        Me.ExtraVegies.AutoSize = True
-        Me.ExtraVegies.Location = New System.Drawing.Point(6, 131)
-        Me.ExtraVegies.Name = "ExtraVegies"
-        Me.ExtraVegies.Size = New System.Drawing.Size(95, 16)
-        Me.ExtraVegies.TabIndex = 3
-        Me.ExtraVegies.Text = "Extra Vegies"
+        Me.Mushrooms.AutoSize = True
+        Me.Mushrooms.Location = New System.Drawing.Point(6, 131)
+        Me.Mushrooms.Name = "Mushrooms"
+        Me.Mushrooms.Size = New System.Drawing.Size(86, 16)
+        Me.Mushrooms.TabIndex = 3
+        Me.Mushrooms.Text = "Mushrooms"
         '
-        'Extraspice3
+        'BellPeppers
         '
-        Me.Extraspice3.AutoSize = True
-        Me.Extraspice3.Location = New System.Drawing.Point(6, 100)
-        Me.Extraspice3.Name = "Extraspice3"
-        Me.Extraspice3.Size = New System.Drawing.Size(98, 16)
-        Me.Extraspice3.TabIndex = 2
-        Me.Extraspice3.Text = "Extra Spice 3"
+        Me.BellPeppers.AutoSize = True
+        Me.BellPeppers.Location = New System.Drawing.Point(6, 100)
+        Me.BellPeppers.Name = "BellPeppers"
+        Me.BellPeppers.Size = New System.Drawing.Size(97, 16)
+        Me.BellPeppers.TabIndex = 2
+        Me.BellPeppers.Text = "Bell Peppers"
         '
-        'Extraspice2
+        'Olives
         '
-        Me.Extraspice2.AutoSize = True
-        Me.Extraspice2.Location = New System.Drawing.Point(6, 70)
-        Me.Extraspice2.Name = "Extraspice2"
-        Me.Extraspice2.Size = New System.Drawing.Size(98, 16)
-        Me.Extraspice2.TabIndex = 1
-        Me.Extraspice2.Text = "Extra Spice 2"
+        Me.Olives.AutoSize = True
+        Me.Olives.Location = New System.Drawing.Point(6, 70)
+        Me.Olives.Name = "Olives"
+        Me.Olives.Size = New System.Drawing.Size(51, 16)
+        Me.Olives.TabIndex = 1
+        Me.Olives.Text = "Olives"
         '
-        'Extraspice1
+        'VeganCheese
         '
-        Me.Extraspice1.AutoSize = True
-        Me.Extraspice1.Location = New System.Drawing.Point(6, 37)
-        Me.Extraspice1.Name = "Extraspice1"
-        Me.Extraspice1.Size = New System.Drawing.Size(98, 16)
-        Me.Extraspice1.TabIndex = 0
-        Me.Extraspice1.Text = "Extra Spice 1"
+        Me.VeganCheese.AutoSize = True
+        Me.VeganCheese.Location = New System.Drawing.Point(6, 37)
+        Me.VeganCheese.Name = "VeganCheese"
+        Me.VeganCheese.Size = New System.Drawing.Size(109, 16)
+        Me.VeganCheese.TabIndex = 0
+        Me.VeganCheese.Text = "Vegan Cheese"
         '
         'gbDrinks
         '
         Me.gbDrinks.BackColor = System.Drawing.Color.Transparent
-        Me.gbDrinks.Controls.Add(Me.btnPlusSprite)
-        Me.gbDrinks.Controls.Add(Me.btnPlusRoyal)
-        Me.gbDrinks.Controls.Add(Me.btnPlusCoke)
-        Me.gbDrinks.Controls.Add(Me.txtSprite)
-        Me.gbDrinks.Controls.Add(Me.txtRoyal)
-        Me.gbDrinks.Controls.Add(Me.txtCoke)
-        Me.gbDrinks.Controls.Add(Me.btnMinusSprite)
-        Me.gbDrinks.Controls.Add(Me.btnMinusRoyal)
-        Me.gbDrinks.Controls.Add(Me.btnMinusCoke)
+        Me.gbDrinks.Controls.Add(Me.btnPlusMixedBerryJuice)
+        Me.gbDrinks.Controls.Add(Me.btnPlusAppleJuice)
+        Me.gbDrinks.Controls.Add(Me.btnPlusOrangeJuice)
+        Me.gbDrinks.Controls.Add(Me.txtMixedBerryJuice)
+        Me.gbDrinks.Controls.Add(Me.txtAppleJuice)
+        Me.gbDrinks.Controls.Add(Me.txtOrangeJuice)
+        Me.gbDrinks.Controls.Add(Me.btnMinusMixedBerryJuice)
+        Me.gbDrinks.Controls.Add(Me.btnMinusAppleJuice)
+        Me.gbDrinks.Controls.Add(Me.btnMinusOrangeJuice)
         Me.gbDrinks.Controls.Add(Me.lblShake3)
         Me.gbDrinks.Controls.Add(Me.lblShake2)
-        Me.gbDrinks.Controls.Add(Me.lblShake1)
+        Me.gbDrinks.Controls.Add(Me.lblOrangeJuice)
         Me.gbDrinks.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.gbDrinks.Location = New System.Drawing.Point(12, 283)
         Me.gbDrinks.Name = "gbDrinks"
@@ -649,86 +649,86 @@ Partial Class frm
         Me.gbDrinks.TabStop = False
         Me.gbDrinks.Text = "Drinks - 15"
         '
-        'btnPlusSprite
+        'btnPlusMixedBerryJuice
         '
-        Me.btnPlusSprite.Location = New System.Drawing.Point(237, 97)
-        Me.btnPlusSprite.Name = "btnPlusSprite"
-        Me.btnPlusSprite.Size = New System.Drawing.Size(32, 23)
-        Me.btnPlusSprite.TabIndex = 21
-        Me.btnPlusSprite.Text = "+"
-        Me.btnPlusSprite.UseVisualStyleBackColor = True
+        Me.btnPlusMixedBerryJuice.Location = New System.Drawing.Point(237, 97)
+        Me.btnPlusMixedBerryJuice.Name = "btnPlusMixedBerryJuice"
+        Me.btnPlusMixedBerryJuice.Size = New System.Drawing.Size(32, 23)
+        Me.btnPlusMixedBerryJuice.TabIndex = 21
+        Me.btnPlusMixedBerryJuice.Text = "+"
+        Me.btnPlusMixedBerryJuice.UseVisualStyleBackColor = True
         '
-        'btnPlusRoyal
+        'btnPlusAppleJuice
         '
-        Me.btnPlusRoyal.Location = New System.Drawing.Point(237, 64)
-        Me.btnPlusRoyal.Name = "btnPlusRoyal"
-        Me.btnPlusRoyal.Size = New System.Drawing.Size(32, 23)
-        Me.btnPlusRoyal.TabIndex = 20
-        Me.btnPlusRoyal.Text = "+"
-        Me.btnPlusRoyal.UseVisualStyleBackColor = True
+        Me.btnPlusAppleJuice.Location = New System.Drawing.Point(237, 64)
+        Me.btnPlusAppleJuice.Name = "btnPlusAppleJuice"
+        Me.btnPlusAppleJuice.Size = New System.Drawing.Size(32, 23)
+        Me.btnPlusAppleJuice.TabIndex = 20
+        Me.btnPlusAppleJuice.Text = "+"
+        Me.btnPlusAppleJuice.UseVisualStyleBackColor = True
         '
-        'btnPlusCoke
+        'btnPlusOrangeJuice
         '
-        Me.btnPlusCoke.Location = New System.Drawing.Point(237, 30)
-        Me.btnPlusCoke.Name = "btnPlusCoke"
-        Me.btnPlusCoke.Size = New System.Drawing.Size(32, 23)
-        Me.btnPlusCoke.TabIndex = 19
-        Me.btnPlusCoke.Text = "+"
-        Me.btnPlusCoke.UseVisualStyleBackColor = True
+        Me.btnPlusOrangeJuice.Location = New System.Drawing.Point(237, 30)
+        Me.btnPlusOrangeJuice.Name = "btnPlusOrangeJuice"
+        Me.btnPlusOrangeJuice.Size = New System.Drawing.Size(32, 23)
+        Me.btnPlusOrangeJuice.TabIndex = 19
+        Me.btnPlusOrangeJuice.Text = "+"
+        Me.btnPlusOrangeJuice.UseVisualStyleBackColor = True
         '
-        'txtSprite
+        'txtMixedBerryJuice
         '
-        Me.txtSprite.Location = New System.Drawing.Point(190, 95)
-        Me.txtSprite.Name = "txtSprite"
-        Me.txtSprite.Size = New System.Drawing.Size(41, 22)
-        Me.txtSprite.TabIndex = 18
-        Me.txtSprite.Text = "0"
-        Me.txtSprite.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txtMixedBerryJuice.Location = New System.Drawing.Point(190, 95)
+        Me.txtMixedBerryJuice.Name = "txtMixedBerryJuice"
+        Me.txtMixedBerryJuice.Size = New System.Drawing.Size(41, 22)
+        Me.txtMixedBerryJuice.TabIndex = 18
+        Me.txtMixedBerryJuice.Text = "0"
+        Me.txtMixedBerryJuice.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'txtRoyal
+        'txtAppleJuice
         '
-        Me.txtRoyal.Location = New System.Drawing.Point(190, 63)
-        Me.txtRoyal.Name = "txtRoyal"
-        Me.txtRoyal.Size = New System.Drawing.Size(41, 22)
-        Me.txtRoyal.TabIndex = 17
-        Me.txtRoyal.Text = "0"
-        Me.txtRoyal.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txtAppleJuice.Location = New System.Drawing.Point(190, 63)
+        Me.txtAppleJuice.Name = "txtAppleJuice"
+        Me.txtAppleJuice.Size = New System.Drawing.Size(41, 22)
+        Me.txtAppleJuice.TabIndex = 17
+        Me.txtAppleJuice.Text = "0"
+        Me.txtAppleJuice.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'txtCoke
+        'txtOrangeJuice
         '
-        Me.txtCoke.Location = New System.Drawing.Point(190, 30)
-        Me.txtCoke.Name = "txtCoke"
-        Me.txtCoke.Size = New System.Drawing.Size(41, 22)
-        Me.txtCoke.TabIndex = 16
-        Me.txtCoke.Text = "0"
-        Me.txtCoke.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
+        Me.txtOrangeJuice.Location = New System.Drawing.Point(190, 30)
+        Me.txtOrangeJuice.Name = "txtOrangeJuice"
+        Me.txtOrangeJuice.Size = New System.Drawing.Size(41, 22)
+        Me.txtOrangeJuice.TabIndex = 16
+        Me.txtOrangeJuice.Text = "0"
+        Me.txtOrangeJuice.TextAlign = System.Windows.Forms.HorizontalAlignment.Center
         '
-        'btnMinusSprite
+        'btnMinusMixedBerryJuice
         '
-        Me.btnMinusSprite.Location = New System.Drawing.Point(152, 95)
-        Me.btnMinusSprite.Name = "btnMinusSprite"
-        Me.btnMinusSprite.Size = New System.Drawing.Size(32, 23)
-        Me.btnMinusSprite.TabIndex = 13
-        Me.btnMinusSprite.Text = "-"
-        Me.btnMinusSprite.UseVisualStyleBackColor = True
+        Me.btnMinusMixedBerryJuice.Location = New System.Drawing.Point(152, 95)
+        Me.btnMinusMixedBerryJuice.Name = "btnMinusMixedBerryJuice"
+        Me.btnMinusMixedBerryJuice.Size = New System.Drawing.Size(32, 23)
+        Me.btnMinusMixedBerryJuice.TabIndex = 13
+        Me.btnMinusMixedBerryJuice.Text = "-"
+        Me.btnMinusMixedBerryJuice.UseVisualStyleBackColor = True
         '
-        'btnMinusRoyal
+        'btnMinusAppleJuice
         '
-        Me.btnMinusRoyal.Location = New System.Drawing.Point(153, 63)
-        Me.btnMinusRoyal.Name = "btnMinusRoyal"
-        Me.btnMinusRoyal.Size = New System.Drawing.Size(32, 23)
-        Me.btnMinusRoyal.TabIndex = 12
-        Me.btnMinusRoyal.Text = "-"
-        Me.btnMinusRoyal.UseVisualStyleBackColor = True
+        Me.btnMinusAppleJuice.Location = New System.Drawing.Point(153, 63)
+        Me.btnMinusAppleJuice.Name = "btnMinusAppleJuice"
+        Me.btnMinusAppleJuice.Size = New System.Drawing.Size(32, 23)
+        Me.btnMinusAppleJuice.TabIndex = 12
+        Me.btnMinusAppleJuice.Text = "-"
+        Me.btnMinusAppleJuice.UseVisualStyleBackColor = True
         '
-        'btnMinusCoke
+        'btnMinusOrangeJuice
         '
-        Me.btnMinusCoke.Location = New System.Drawing.Point(152, 29)
-        Me.btnMinusCoke.Name = "btnMinusCoke"
-        Me.btnMinusCoke.Size = New System.Drawing.Size(32, 23)
-        Me.btnMinusCoke.TabIndex = 11
-        Me.btnMinusCoke.Text = "-"
-        Me.btnMinusCoke.UseVisualStyleBackColor = True
+        Me.btnMinusOrangeJuice.Location = New System.Drawing.Point(152, 29)
+        Me.btnMinusOrangeJuice.Name = "btnMinusOrangeJuice"
+        Me.btnMinusOrangeJuice.Size = New System.Drawing.Size(32, 23)
+        Me.btnMinusOrangeJuice.TabIndex = 11
+        Me.btnMinusOrangeJuice.Text = "-"
+        Me.btnMinusOrangeJuice.UseVisualStyleBackColor = True
         '
         'lblShake3
         '
@@ -748,14 +748,14 @@ Partial Class frm
         Me.lblShake2.TabIndex = 1
         Me.lblShake2.Text = "Shake 2 12 oz."
         '
-        'lblShake1
+        'lblOrangeJuice
         '
-        Me.lblShake1.AutoSize = True
-        Me.lblShake1.Location = New System.Drawing.Point(6, 37)
-        Me.lblShake1.Name = "lblShake1"
-        Me.lblShake1.Size = New System.Drawing.Size(111, 16)
-        Me.lblShake1.TabIndex = 0
-        Me.lblShake1.Text = "Shake 1  12 oz."
+        Me.lblOrangeJuice.AutoSize = True
+        Me.lblOrangeJuice.Location = New System.Drawing.Point(6, 37)
+        Me.lblOrangeJuice.Name = "lblOrangeJuice"
+        Me.lblOrangeJuice.Size = New System.Drawing.Size(147, 16)
+        Me.lblOrangeJuice.TabIndex = 0
+        Me.lblOrangeJuice.Text = "Orange Juice  12 oz."
         '
         'lblTotal
         '
@@ -888,70 +888,70 @@ Partial Class frm
 
     End Sub
     Friend WithEvents gb11inches As System.Windows.Forms.GroupBox
-    Friend WithEvents lblGulay4 As System.Windows.Forms.Label
-    Friend WithEvents lblGulay3 As System.Windows.Forms.Label
-    Friend WithEvents lblGulay2 As System.Windows.Forms.Label
-    Friend WithEvents lblGulay1 As System.Windows.Forms.Label
+    Friend WithEvents GreenGarden As System.Windows.Forms.Label
+    Friend WithEvents Mushroom As System.Windows.Forms.Label
+    Friend WithEvents VeggieSupreme As System.Windows.Forms.Label
+    Friend WithEvents Margherita As System.Windows.Forms.Label
     Friend WithEvents lblPizza As System.Windows.Forms.Label
     Friend WithEvents gbGulayset2 As System.Windows.Forms.GroupBox
-    Friend WithEvents txtThree As System.Windows.Forms.TextBox
-    Friend WithEvents txtLuncheon As System.Windows.Forms.TextBox
-    Friend WithEvents txtLoaded As System.Windows.Forms.TextBox
-    Friend WithEvents txtMeatlovers As System.Windows.Forms.TextBox
-    Friend WithEvents btnPlusTK As System.Windows.Forms.Button
-    Friend WithEvents btnMinusTK As System.Windows.Forms.Button
-    Friend WithEvents btnPlusLM As System.Windows.Forms.Button
-    Friend WithEvents btnMinusLM As System.Windows.Forms.Button
-    Friend WithEvents btnPlusLH As System.Windows.Forms.Button
-    Friend WithEvents btnMinusLH As System.Windows.Forms.Button
-    Friend WithEvents btnPlusMD As System.Windows.Forms.Button
-    Friend WithEvents btnMinusMD As System.Windows.Forms.Button
-    Friend WithEvents txt2Three As System.Windows.Forms.TextBox
-    Friend WithEvents txt2Luncheon As System.Windows.Forms.TextBox
-    Friend WithEvents txt2Loaded As System.Windows.Forms.TextBox
-    Friend WithEvents txt2Meatlovers As System.Windows.Forms.TextBox
-    Friend WithEvents btn2PlusTK As System.Windows.Forms.Button
-    Friend WithEvents btn2MinusTK As System.Windows.Forms.Button
-    Friend WithEvents btn2PlusLM As System.Windows.Forms.Button
-    Friend WithEvents btn2MinusLM As System.Windows.Forms.Button
-    Friend WithEvents btn2PlusLH As System.Windows.Forms.Button
-    Friend WithEvents btn2MinusLH As System.Windows.Forms.Button
-    Friend WithEvents btn2PlusMD As System.Windows.Forms.Button
-    Friend WithEvents btn2MinusMD As System.Windows.Forms.Button
-    Friend WithEvents lblGulay8 As System.Windows.Forms.Label
-    Friend WithEvents lbl2Gulay7 As System.Windows.Forms.Label
-    Friend WithEvents lbl2Gulay6 As System.Windows.Forms.Label
-    Friend WithEvents lbl2Meatlovers As System.Windows.Forms.Label
+    Friend WithEvents txtGreenGarden As System.Windows.Forms.TextBox
+    Friend WithEvents txtMushroom As System.Windows.Forms.TextBox
+    Friend WithEvents txtVeggieSupreme As System.Windows.Forms.TextBox
+    Friend WithEvents txtMargherita As System.Windows.Forms.TextBox
+    Friend WithEvents btnPlusGG As System.Windows.Forms.Button
+    Friend WithEvents btnMinusGG As System.Windows.Forms.Button
+    Friend WithEvents btnPlusMU As System.Windows.Forms.Button
+    Friend WithEvents btnMinusMU As System.Windows.Forms.Button
+    Friend WithEvents btnPlusVS As System.Windows.Forms.Button
+    Friend WithEvents btnMinusVS As System.Windows.Forms.Button
+    Friend WithEvents btnPlusMG As System.Windows.Forms.Button
+    Friend WithEvents btnMinusMG As System.Windows.Forms.Button
+    Friend WithEvents txt2DriedFruit As System.Windows.Forms.TextBox
+    Friend WithEvents txt2Tempeh As System.Windows.Forms.TextBox
+    Friend WithEvents txt2Hummus As System.Windows.Forms.TextBox
+    Friend WithEvents txt2Quinoa As System.Windows.Forms.TextBox
+    Friend WithEvents btn2PlusDF As System.Windows.Forms.Button
+    Friend WithEvents btn2MinusDF As System.Windows.Forms.Button
+    Friend WithEvents btn2PlusTempeh As System.Windows.Forms.Button
+    Friend WithEvents btn2MinusTempeh As System.Windows.Forms.Button
+    Friend WithEvents btn2PlusHummus As System.Windows.Forms.Button
+    Friend WithEvents btn2MinusHummus As System.Windows.Forms.Button
+    Friend WithEvents btn2PlusQuinoa As System.Windows.Forms.Button
+    Friend WithEvents btn2MinusQuinoa As System.Windows.Forms.Button
+    Friend WithEvents lblDriedFruit As System.Windows.Forms.Label
+    Friend WithEvents lbl2Tempeh As System.Windows.Forms.Label
+    Friend WithEvents lbl2Hummus As System.Windows.Forms.Label
+    Friend WithEvents lbl2Quinoa As System.Windows.Forms.Label
     Friend WithEvents AddOn As System.Windows.Forms.GroupBox
-    Friend WithEvents btnPlusVegies As System.Windows.Forms.Button
-    Friend WithEvents btnPlusHotdog As System.Windows.Forms.Button
-    Friend WithEvents btnPlusExtraspice2 As System.Windows.Forms.Button
-    Friend WithEvents btnPlusExtraSpice1 As System.Windows.Forms.Button
-    Friend WithEvents txtVegies As System.Windows.Forms.TextBox
-    Friend WithEvents txtHotdog As System.Windows.Forms.TextBox
-    Friend WithEvents txtMeat As System.Windows.Forms.TextBox
-    Friend WithEvents txtExtraSpice1 As System.Windows.Forms.TextBox
-    Friend WithEvents btnMinusVegies As System.Windows.Forms.Button
-    Friend WithEvents btnMinusHotdog As System.Windows.Forms.Button
-    Friend WithEvents btnMinusMeat As System.Windows.Forms.Button
-    Friend WithEvents btnMinusExtraSpice As System.Windows.Forms.Button
-    Friend WithEvents ExtraVegies As System.Windows.Forms.Label
-    Friend WithEvents Extraspice3 As System.Windows.Forms.Label
-    Friend WithEvents Extraspice2 As System.Windows.Forms.Label
-    Friend WithEvents Extraspice1 As System.Windows.Forms.Label
+    Friend WithEvents btnPlusMushrooms As System.Windows.Forms.Button
+    Friend WithEvents btnBellpeppers As System.Windows.Forms.Button
+    Friend WithEvents btnPlusOlives As System.Windows.Forms.Button
+    Friend WithEvents btnPlusVeganCheese As System.Windows.Forms.Button
+    Friend WithEvents txtMushrooms As System.Windows.Forms.TextBox
+    Friend WithEvents txtBellPeppers As System.Windows.Forms.TextBox
+    Friend WithEvents txtOlives As System.Windows.Forms.TextBox
+    Friend WithEvents txtVeganCheese As System.Windows.Forms.TextBox
+    Friend WithEvents btnMushrooms As System.Windows.Forms.Button
+    Friend WithEvents btnBellpepper As System.Windows.Forms.Button
+    Friend WithEvents btnOlives As System.Windows.Forms.Button
+    Friend WithEvents btnMinusVeganCheese As System.Windows.Forms.Button
+    Friend WithEvents Mushrooms As System.Windows.Forms.Label
+    Friend WithEvents BellPeppers As System.Windows.Forms.Label
+    Friend WithEvents Olives As System.Windows.Forms.Label
+    Friend WithEvents VeganCheese As System.Windows.Forms.Label
     Friend WithEvents gbDrinks As System.Windows.Forms.GroupBox
-    Friend WithEvents btnPlusSprite As System.Windows.Forms.Button
-    Friend WithEvents btnPlusRoyal As System.Windows.Forms.Button
-    Friend WithEvents btnPlusCoke As System.Windows.Forms.Button
-    Friend WithEvents txtSprite As System.Windows.Forms.TextBox
-    Friend WithEvents txtRoyal As System.Windows.Forms.TextBox
-    Friend WithEvents txtCoke As System.Windows.Forms.TextBox
-    Friend WithEvents btnMinusSprite As System.Windows.Forms.Button
-    Friend WithEvents btnMinusRoyal As System.Windows.Forms.Button
-    Friend WithEvents btnMinusCoke As System.Windows.Forms.Button
+    Friend WithEvents btnPlusMixedBerryJuice As System.Windows.Forms.Button
+    Friend WithEvents btnPlusAppleJuice As System.Windows.Forms.Button
+    Friend WithEvents btnPlusOrangeJuice As System.Windows.Forms.Button
+    Friend WithEvents txtMixedBerryJuice As System.Windows.Forms.TextBox
+    Friend WithEvents txtAppleJuice As System.Windows.Forms.TextBox
+    Friend WithEvents txtOrangeJuice As System.Windows.Forms.TextBox
+    Friend WithEvents btnMinusMixedBerryJuice As System.Windows.Forms.Button
+    Friend WithEvents btnMinusAppleJuice As System.Windows.Forms.Button
+    Friend WithEvents btnMinusOrangeJuice As System.Windows.Forms.Button
     Friend WithEvents lblShake3 As System.Windows.Forms.Label
     Friend WithEvents lblShake2 As System.Windows.Forms.Label
-    Friend WithEvents lblShake1 As System.Windows.Forms.Label
+    Friend WithEvents lblOrangeJuice As System.Windows.Forms.Label
     Friend WithEvents lblTotal As System.Windows.Forms.Label
     Friend WithEvents txtTotal As System.Windows.Forms.TextBox
     Friend WithEvents btnTotalOrder As System.Windows.Forms.Button

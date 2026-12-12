@@ -1,0 +1,14 @@
+{
+  "name": "kaivegan-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.26.6"
+  }
+}
